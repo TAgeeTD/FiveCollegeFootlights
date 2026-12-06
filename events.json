@@ -581,6 +581,18 @@
       "isNew": false
     },
     {
+      "title": "Amherst College Madrigal Singers / Concert",
+      "titleExplain": "\"Student-run ensemble's winter concert.",
+      "date": "2026-12-10",
+      "startTime": "8 p.m.",
+      "endTime": null,
+      "location": "Mead Art Museum, Rotherwas Room",
+      "college": "Amherst",
+      "tickets": null,
+      "url": "https://www.amherst.edu/academiclife/departments/music/ensembles/madrigal-singers",
+      "dateAdded": "2026-12-06"
+        },
+    {
       "title": "MASSive Desk Concert Series",
       "titleExplain": "\"Get to know some MASSively talented up-and-coming UMass musicians in this chill monthly concert series.\"",
       "date": "2026-12-10",

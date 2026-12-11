@@ -614,7 +614,7 @@
       "endTime": "9 p.m.",
       "location": "Scott Gym Dance Studio",
       "college": "Smith",
-      "tickets": "Ticket reservations are required at smitharts.ludus.com",
+      "tickets": "Sold out. Arrive early for in-person wait list.",
       "url": "https://www.smith.edu/news-events/events/bare-bones-dance-concert-0",
       "isNew": false
     },
@@ -632,7 +632,7 @@
     },
     {
       "title": "Vocal Jazz Ensemble",
-      "titleExplain": "Repertoire to be announced.",
+      "titleExplain": "\"Basie’s Vocalese,\" a vocal celebration of the Count Basie Orchestra.",
       "date": "2026-12-13",
       "startTime": "4 p.m.",
       "endTime": null,

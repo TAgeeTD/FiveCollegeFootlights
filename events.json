@@ -1,6 +1,20 @@
 {
   "events": [
 {
+  "title": "",
+  "titleExplain": "",
+  "date": "2026-11-30",
+  "startTime": "p.m.",
+  "endTime": null,
+  "location": "",
+  "college": "",
+  "tickets": "",
+  "url": "",
+  "imageAlt": "",
+  "imageURL": "",
+  "dateAdded": ""
+},
+{
   "title": "Graduate Brass Quintet / Concert",
   "titleExplain": "Performing classics as well as new and arranged works.",
   "date": "2026-11-30",
@@ -13,7 +27,7 @@
   "dateAdded": "2026-11-17",
   "isNew": false
 },
-        {
+    {
       "title": "Brass Bash / Concert",
       "titleExplain": "Faculty Brass Quintet plus the Trombone, Jazz Trombone, Horn, Trumpet & Brass Choirs, including a performance by a massed choir of all brass students.",
       "date": "2026-12-01",
